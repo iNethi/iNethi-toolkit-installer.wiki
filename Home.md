@@ -34,7 +34,7 @@ Make sure you understand the following technologies and concepts
 * [Keycloak and iNethi Toolkit Backend](https://github.com/iNethi/iNethi-toolkit-installer/wiki/iNethi-Toolkit-Backend-Detail)
 * [iNethi Toolkit Backend and RADIUSdesk](https://github.com/iNethi/iNethi-toolkit-installer/wiki/iNethi-Toolkit-Backend-RADIUSdesk)
 * [Open5GS and srsRAN](https://github.com/iNethi/iNethi-toolkit-installer/wiki/Open5GS-srsRAN)
-* [RADIUSdesk and Open5GS-NAS](https://github.com/iNethi/iNethi-toolkit-installer/wiki/RADIUSdesk-Open5GSNAS)
+* [RADIUSdesk and iNethi Toolkit NAS](https://github.com/iNethi/iNethi-toolkit-installer/wiki/RADIUSdesk-Open5GSNAS)
 * [iNethi Toolkit Backend M-Pesa integration](https://github.com/iNethi/iNethi-toolkit-installer/wiki/iNethi-Toolkit-Backend-M-Pesa)
 * [Health Checks](https://github.com/iNethi/iNethi-toolkit-installer/wiki/Health-Checks)
 
